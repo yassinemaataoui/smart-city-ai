@@ -136,4 +136,4 @@ python -m http.server 8080
 # Or use VS Code Live Server
 
 
-docker-compose up -d
+docker-compose up -d"# smart-city-ai" 
